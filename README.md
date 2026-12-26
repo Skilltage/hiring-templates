@@ -1,11 +1,12 @@
 # Editable hiring templates
 
-[English](https://github.com/Skilltage/hiring-templates/blob/main/locales/en/README.md) · [Dansk](https://github.com/Skilltage/hiring-templates/blob/main/locales/da/README.md) · [Polski](https://github.com/Skilltage/hiring-templates/blob/main/locales/pl/README.md) · [Nederlands](https://github.com/Skilltage/hiring-templates/blob/main/locales/nl/README.md)
+[English](https://github.com/Skilltage/hiring-templates/blob/main/locales/en/README.md) · [Dansk](https://github.com/Skilltage/hiring-templates/blob/main/locales/da/README.md) · [Polski](https://github.com/Skilltage/hiring-templates/blob/main/locales/pl/README.md) · [Nederlands](https://github.com/Skilltage/hiring-templates/blob/main/locales/nl/README.md) · [Svenska](https://github.com/Skilltage/hiring-templates/blob/main/locales/sv/README.md)
 
 Working documents for hiring teams: make the role concrete, agree what CV information supports each requirement, and compare vendor demonstrations. They are independent of the Skilltage application.
 
 ## Contents
 
+- [Role kits for nine jobs](#role-kits)
 - [Hiring intake brief](locales/en/hiring-intake.md)
 - [Screening calibration](locales/en/screening-calibration.md)
 - [screening-calibration.csv](locales/en/screening-calibration.csv)
@@ -16,6 +17,20 @@ Working documents for hiring teams: make the role concrete, agree what CV inform
 - [code-sample-review.csv](locales/en/code-sample-review.csv)
 - [worksheet-guide.md](locales/en/worksheet-guide.md)
 
+## Role kits
+
+A researched starting point for hiring one person. Each kit helps you choose the right version of the job, set the requirements, decide what to tell candidates and pick interview questions, with examples of how other companies do it. Researched in December 2026. The English kits are written for the UK and Ireland. They are not legal advice.
+
+- [Software developer](locales/en/roles/software-developer.md)
+- [Mechanical engineer](locales/en/roles/mechanical-engineer.md)
+- [Electrical and automation engineer](locales/en/roles/electrical-automation-engineer.md)
+- [Bookkeeper](locales/en/roles/bookkeeper.md)
+- [Administrative assistant](locales/en/roles/administrative-assistant.md)
+- [Buyer](locales/en/roles/buyer.md)
+- [Sales consultant](locales/en/roles/sales-consultant.md)
+- [Customer service](locales/en/roles/customer-service.md)
+- [Marketing coordinator](locales/en/roles/marketing-coordinator.md)
+
 ## Run the comparison
 
 1. Complete hiring-intake.md with the hiring manager before writing the job ad.
@@ -23,7 +38,7 @@ Working documents for hiring teams: make the role concrete, agree what CV inform
 3. Confirm the criteria version, owner and reopening conditions before reviewing live applications.
 4. Use vendor-evaluation.md and vendor-comparison.csv for observed vendor behaviour; write notes before scores.
 
-Templates and column explanations are available in four languages. CSV column keys remain English so files can be compared and imported consistently. Use worksheet-guide.md for the column meanings.
+Templates and column explanations are available in English, Danish, Polish and Dutch. The role kits are also available in Swedish. CSV column keys remain English so files can be compared and imported consistently. Use worksheet-guide.md for the column meanings.
 
 ## Limits and decision boundaries
 
